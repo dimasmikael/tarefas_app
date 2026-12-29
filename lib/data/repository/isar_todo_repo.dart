@@ -1,4 +1,4 @@
-import 'package:isar/isar.dart';
+import 'package:isar_community/isar.dart';
 import 'package:tarefas_app/data/models/isar_todo.dart';
 import 'package:tarefas_app/domain/repositoy/todo_repo.dart';
 
